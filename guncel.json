@@ -1,0 +1,75 @@
+{
+ "month": "Aralık 2026",
+ "updated": "2026-12-23",
+ "intro": "Yılbaşı alışverişi, kargo beklentisi ve yapay zekâ bu ayın ortak malzemesi.",
+ "traps": [
+  {
+   "id": "2026-12-yilbasi",
+   "title": "Yılbaşı fırsatı ve sahte kargo",
+   "how": "Sahte mağazalar ve kargo bildirimleri yılbaşı öncesinde çoğalır. \"Paketiniz gümrükte\", \"adresiniz eksik\" gibi mesajlar gerçek siteye çok benzeyen bir sayfaya götürüp kart bilgini ister.",
+   "sign": "Küçük bir ücret, kısa süre ve mesajın içinde gelen bağlantı.",
+   "action": "Mağazayı ve kargoyu kendi uygulamasından aç. Mesajdaki bağlantıdan ödeme yapma.",
+   "source": { "name": "Yeşil Robot, Google raporu", "url": "https://yesilrobot.net/google-dolandiricilik-uyarisi-android-korumalari", "date": "2026-12-11" }
+  },
+  {
+   "id": "2026-12-cuzdan",
+   "title": "Kartını başka telefona ekleme",
+   "how": "Sahte kargo veya otoyol sayfası önce kart bilgini, sonra bankanın gönderdiği kodu ister. Bu kod ödeme için değil, kartını dolandırıcının telefonundaki dijital cüzdana eklemek içindir.",
+   "sign": "Bankanın mesajında ödeme tutarı yerine cüzdana veya cihaza kart ekleme yazar.",
+   "action": "Kod mesajının tamamını oku. İşlemi sen başlatmadıysan kodu girme, bankanı ara.",
+   "source": { "name": "Yeşil Robot, Google raporu", "url": "https://yesilrobot.net/google-dolandiricilik-uyarisi-android-korumalari", "date": "2026-12-11" }
+  },
+  {
+   "id": "2026-12-ses",
+   "title": "Yakınının sesiyle arama",
+   "how": "Yapay zekâ, tanıdığın birinin sesini taklit edebiliyor. Görüntülü aramada yüz de değiştirilebildiği için kısa bir görüntülü görüşme artık kimlik kanıtı sayılmaz.",
+   "sign": "Tanıdık ses, acil bir olay ve hemen para isteği.",
+   "action": "Kapat ve kişiyi bildiğin numarasından ara. Ailenle önceden bir güvenlik sorusu belirle.",
+   "source": { "name": "Net Haber, Kilis Emniyet Müdürlüğü uyarısı", "url": "https://www.nethaber.com.tr/haber/kilis-emniyet-mudurlugunden-yapay-zeka-destekli-dolandiricilik-uyarisi-1069155", "date": "2026-12-14" }
+  },
+  {
+   "id": "2026-12-destek",
+   "title": "Aramada çıkan sahte destek hattı",
+   "how": "Dolandırıcılar ele geçirdikleri sitelere ve forumlara sahte banka ve havayolu numaraları yerleştiriyor. Numarayı internette arayınca karşına bunlar çıkabiliyor.",
+   "sign": "Temsilci uzaktan erişim uygulaması, hediye kartı veya doğrulama kodu ister.",
+   "action": "Numarayı kartının arkasından ya da kurumun kendi uygulamasından al.",
+   "source": { "name": "Yeşil Robot, Google raporu", "url": "https://yesilrobot.net/google-dolandiricilik-uyarisi-android-korumalari", "date": "2026-12-11" }
+  },
+  {
+   "id": "2026-12-whatsapp",
+   "title": "WhatsApp'a gizlice cihaz bağlama",
+   "how": "Sahte bir doğrulama sayfası telefon numaranı ister, sonra WhatsApp'ta bir kod girmeni ya da QR okutmanı söyler. Onaylarsan saldırganın cihazı hesabına bağlanır. Telefonun normal çalıştığı için fark etmeyebilirsin.",
+   "sign": "Sen başlatmadığın halde gelen eşleştirme kodu veya QR isteği.",
+   "action": "WhatsApp'ta Bağlı cihazlar bölümünü aç, tanımadığın cihazdan çıkış yap. WhatsApp'ı ve telefonunu güncel tut.",
+   "source": { "name": "Konsol Köşesi, Almanya BSI uyarısı", "url": "https://konsolkosesi.com/post/whatsapp-ghost-pairing-dolandiriciligi-bagli-cihazlar/", "date": "2026-08-31" }
+  },
+  {
+   "id": "2026-12-clickfix",
+   "title": "\"Robot değilim\" deyip komut yapıştırtma",
+   "how": "Bir site doğrulama ya da hata düzeltme bahanesiyle bilgisayarında bir pencere açmanı ve kopyalanan metni yapıştırmanı ister. Yapıştırdığın şey zararlı yazılımı kuran komuttur. Bu sayfalara çoğunlukla arama sonuçlarından gelinir.",
+   "sign": "Windows + R, Windows + X veya Terminal açmanı isteyen bir web sayfası.",
+   "action": "Hiçbir gerçek doğrulama bunu istemez. Sayfayı kapat, hiçbir şey yapıştırma.",
+   "source": { "name": "Push Security araştırması (İngilizce)", "url": "https://pushsecurity.com/blog/the-state-of-clickfix-by-detection-data", "date": "2026-09-23" }
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Bir site \"Robot olmadığını doğrula: Windows + R'ye bas, Ctrl + V yap, Enter'a bas\" diyor. Ne yaparsın?",
+   "options": ["Adımları uygularım, sıradan bir doğrulama", "Sayfayı kapatırım", "Başka tarayıcıda aynısını denerim"],
+   "correct": 1,
+   "why": "Bu adımlar bilgisayarında komut çalıştırır. Gerçek doğrulamalar tarayıcının dışına çıkmanı istemez."
+  },
+  {
+   "question": "Kargo ücreti öderken bankandan \"Kartınızı dijital cüzdana ekleme kodunuz\" mesajı geldi. Bu ne demek?",
+   "options": ["Ödeme onaylanıyor, kodu girerim", "Banka kartımı yeniliyor", "Biri kartımı kendi telefonuna eklemeye çalışıyor"],
+   "correct": 2,
+   "why": "Kod ödeme için değil, cüzdan içindir. Kodu girme, bankanı arayıp kartını kapattır."
+  },
+  {
+   "question": "Annenin sesi, yabancı bir numaradan acil para istiyor. İlk adım?",
+   "options": ["Kapatıp annemi kendi numarasından ararım", "Sesi tanıdım, gönderirim", "Görüntülü arama isterim, yüzünü görürsem gönderirim"],
+   "correct": 0,
+   "why": "Hem ses hem görüntü taklit edilebiliyor. Bildiğin numaradan geri aramak en sağlam doğrulamadır."
+  }
+ ]
+}
